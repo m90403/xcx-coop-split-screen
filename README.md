@@ -22,14 +22,14 @@ controller, its own character and its own save, in the same open world.
 
 | | |
 |---|---|
-| Game | **XCX Recomp 0.1.21** ([release v0.1.21](https://github.com/jmars125/xcx-recomp/releases/tag/v0.1.21)) with **game update 2.0.0**, installed and working. Other versions are refused by the installer. |
+| Game | **XCX Recomp 0.1.22** ([release v0.1.22](https://github.com/jmars125/xcx-recomp/releases/tag/v0.1.22)) with **game update 2.0.0**, installed and working. Other versions are refused by the installer. |
 | Folders | The game folder (with `xcx.exe`, `exefs`, `romfs`) and the setup folder that built it (with `python`, `llvm`, `bin`, `runtime`). |
 | Controllers | Two Xbox-compatible controllers. Controller 1 is the host, controller 2 the guest. |
 | System | Windows 10 or 11. About 3 GB of free disk space during installation, about 500 MB afterwards. |
 
 ## Download
 
-Get **`XCX-Coop-Split-Screen-0.1.2-alpha.zip`** from the [Releases page](../../releases).
+Get **`XCX-Coop-Split-Screen-0.1.3-alpha.zip`** from the [Releases page](../../releases).
 
 ## Install
 
