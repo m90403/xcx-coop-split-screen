@@ -1,6 +1,34 @@
 Xenoblade Chronicles X: Definitive Edition - two-player split-screen co-op
 Release notes
 
+0.1.3-alpha (public alpha 4)
+----------------------------
+For XCX Recomp 0.1.22 with game update 2.0.0. Gameplay baseline: development build V466.
+The mod moves to XCX Recomp 0.1.22: update your PC version to 0.1.22 first (its setup builds the game again), then
+install this over your co-op installation. The co-op program is built again; both players' saves are kept. A game
+folder built by 0.1.21 is refused by this installer (0.1.2-alpha stays available for it).
+
+Fixed, found in a two-player playthrough of the story from two new characters (checked in automated two-player
+sessions; not yet confirmed in play by a person)
+- Prologue, the fight at the West Gate: the guest fought and was rewarded, but its story did not go on afterwards.
+  One enemy of a scripted pack never reached the guest's story script. Both players' stories now continue.
+- Chapter 1, the step that asks for Lin in the party: when the guest changed its party while connected, the guest's
+  save lost its own party member, and co-op could not be started again from those saves. The guest's own party is
+  now kept.
+
+New with XCX Recomp 0.1.22
+- Everything 0.1.22 brings to the PC version itself (see its release notes); the co-op adds nothing to it and
+  takes nothing away.
+
+Known limitations
+- Lifts: when one player operates a lift, the other can be locked on it or find an empty shaft. Both players
+  should stand on the lift and press Activate at the same moment.
+- In the battle party panel the teammate's level and HP can be out of date, and the Active Members screen shows the
+  teammate's row under the local player's name. Display only.
+- The story was played with two new characters up to Chapter 1 (the Administrative District); nothing is known
+  beyond that for two new characters.
+- The limitations of 0.1.2-alpha below still apply.
+
 0.1.2-alpha (public alpha 3)
 ----------------------------
 For XCX Recomp 0.1.21 with game update 2.0.0. Gameplay baseline: development build V459.
