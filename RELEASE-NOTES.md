@@ -1,6 +1,24 @@
 Xenoblade Chronicles X: Definitive Edition - two-player split-screen co-op
 Release notes
 
+0.1.5-alpha (public alpha 6)
+----------------------------
+For XCX Recomp 0.1.22 with game update 2.0.0. Gameplay baseline: development build V479.
+Installing it over an earlier alpha builds the co-op program again and keeps both players' saves.
+
+Fixed
+- The guest's game closed about two minutes after the first Tyrant story fight began. A scene that replaces only
+  the guest's own character left the guest waiting for the host's character to be rebuilt, which the game does
+  not do there; the guest now keeps the host's character it already has. The same could happen at other story
+  scenes of that kind. With this build the fight was played through by two players (one PC, two new characters);
+  in that session the situation itself did not come up again, so the correction is not yet seen at work.
+
+Known limitations
+- A story step that is completed by reaching a place or pressing something can stay open on the other player's
+  game for a while (an extra distance marker on that screen). In the playthrough it closed by itself after the
+  next story steps.
+- The limitations of 0.1.4-alpha below still apply.
+
 0.1.4-alpha (public alpha 5)
 ----------------------------
 For XCX Recomp 0.1.22 with game update 2.0.0. Gameplay baseline: development build V476.
