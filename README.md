@@ -29,7 +29,7 @@ controller, its own character and its own save, in the same open world.
 
 ## Download
 
-Get **`XCX-Coop-Split-Screen-0.1.3-alpha.zip`** from the [Releases page](../../releases).
+Get **`XCX-Coop-Split-Screen-0.1.4-alpha.zip`** from the [Releases page](../../releases).
 
 ## Install
 
