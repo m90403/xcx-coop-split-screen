@@ -1,6 +1,25 @@
 Xenoblade Chronicles X: Definitive Edition - two-player split-screen co-op
 Release notes
 
+0.1.4-alpha (public alpha 5)
+----------------------------
+For XCX Recomp 0.1.22 with game update 2.0.0. Gameplay baseline: development build V476.
+Installing it over an earlier alpha builds the co-op program again and keeps both players' saves.
+
+Fixed and confirmed in play (two players on one PC, the lift of the West Gate hangar; other lifts were not tried)
+- Lifts: when one player operated a lift, the other player's lift stayed behind: its gate stayed closed, a
+  companion was locked behind it, or the two screens showed the lift at different heights. One press now moves the
+  lift for both players, whoever presses, also when both press, and the gates open on both screens.
+- A lift the two players' saves remember at different heights: when co-op starts, the guest's lift takes the
+  host's position. Nothing changes on the host's screen.
+- On a moving lift the other player's character stays on the platform instead of floating above it or sinking
+  into it.
+
+Known limitations
+- On a moving lift the other player's companions can still trail the platform a little until it stops.
+- A player who watches from the landing sees the other player slightly off the moving platform.
+- The limitations of 0.1.3-alpha below still apply, except the one about lifts.
+
 0.1.3-alpha (public alpha 4)
 ----------------------------
 For XCX Recomp 0.1.22 with game update 2.0.0. Gameplay baseline: development build V466.
